@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="MasterSuite" parallel="false">
+<suite-files>
+<suite-file path="testng1.xml"/>
+<suite-file path="testng.xml"/>
+</suite-files>
+ 
+</suite>
+ 

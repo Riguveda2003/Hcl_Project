@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [ParameterSuite]]">
+  <test thread-count="5" name="Login(failed)(failed)">
+    <parameter name="password" value="secret_sauce"/>
+    <parameter name="username" value="standard_user"/>
+    <classes>
+      <class name="com.ranjit.projecttt.test8">
+        <methods>
+          <include name="testLoginSuccess"/>
+          <include name="launchBrowser"/>
+          <include name="setupDriverPath"/>
+          <include name="navigateToSite"/>
+        </methods>
+      </class> <!-- com.ranjit.projecttt.test8 -->
+    </classes>
+  </test> <!-- Login(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [ParameterSuite]] -->

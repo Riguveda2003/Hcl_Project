@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Failed suite [Group Suite]">
+  <test thread-count="5" name=" Smoke Tests(failed)">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.ranjit.projecttt.test6">
+        <methods>
+          <include name="testToLogin"/>
+          <include name="userName"/>
+        </methods>
+      </class> <!-- com.ranjit.projecttt.test6 -->
+    </classes>
+  </test> <!--  Smoke Tests(failed) -->
+</suite> <!-- Failed suite [Group Suite] -->

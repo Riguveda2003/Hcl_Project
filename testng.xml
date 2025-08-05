@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+ 
+  <!-- Run only Smoke group -->
+  <test name="Smoke Tests">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.ranjit.projecttt.test6"/>
+    </classes>
+  </test>
+ 
+  <!-- Run only Regression group -->
+  <test name="Regression Tests">
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.ranjit.projecttt.test6"/>
+    </classes>
+  </test>
+ 
+  <!-- Run both Smoke and Regression groups -->
+  <test name="SmokeRegression">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.ranjit.projecttt.test6"/>
+    </classes>
+  </test>
+ 
+</suite>
+ 

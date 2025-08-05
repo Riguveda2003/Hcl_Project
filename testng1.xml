@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="ParameterSuite">
+  <test name="Login">
+  <parameter name ="username" value="standard_user"/>
+  <parameter name ="password" value="secret_sauce"/>
+  <classes>
+  <class name="com.ranjit.projecttt.test8"/>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
